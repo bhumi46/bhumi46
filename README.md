@@ -1,64 +1,57 @@
-<h1 align="center">Hi 👋, I'm Bhuminathan</h1>
-<h3 align="center">A Passionate DevOps Engineer from India 🇮🇳</h3>
+<h1 align="center">Hi, I'm Bhuminathan 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=DevOps+Engineer;Cloud+Enthusiast;Kubernetes+%7C+Docker+%7C+Terraform;Always+Learning+New+Things" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/bhumi46/bhumi46/main/code.gif" width="600" alt="coding animation" />
+  DevOps Engineer · Infrastructure Repository Maintainer at <a href="https://github.com/mosip">MOSIP</a> · Certified Kubernetes Administrator
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/kubernetes-icon.svg" alt="Kubernetes" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="AWS" width="65" height="65" />
-  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" width="65" height="65" />
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="65" height="65" />
-  <img src="https://www.vectorlogo.zone/logos/argoprojio/argoprojio-icon.svg" alt="ArgoCD" width="65" height="65" />
-  <img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" alt="Helm" width="65" height="65" />
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-</p>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bhumi46&label=Profile%20views&color=0e75b6&style=flat" alt="bhumi46" /> </p>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhumi46" alt="bhumi46" /></a> </p>
-
-- ✌️ I'm looking for a position in a reputed, dynamic company **where I can utilize my skills to the benefits of the company.**
-
-- 🤝 I am highly proficient in AWS and Azure Fundamentals, Linux fundamentals and scripting, Git, **Terraform, and GitOps practices**. **I am currently focusing on Kubernetes, Helm and Monitoring tools..**
-
-- 🔎 I am looking for Opportunities in AWS and Azure DevOps Engineer roles. **Open to other opportunities.**
-
-- 📫 How to reach me **thisisbn46@gmail.com**
-
-- ⚡ Fun fact **I'm a Mechanical Engineering graduate..**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/bhuminathan46" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="bhuminathan46" height="30" width="40" /></a>
-<a href="mailto:thisisbn46@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" height="30" /></a>
+  <a href="https://www.credly.com/badges/a0126c00-27c4-48b6-83bd-deae0c73d09a"><img alt="CKA: Certified Kubernetes Administrator" width="110" src="https://images.credly.com/size/680x680/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/> </a> 
-<a href="https://argo-cd.readthedocs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/argoprojio/argoprojio-icon.svg" alt="argocd" width="40" height="40"/> </a> 
-<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> 
-<a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> 
-<a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> 
-<a href="https://helm.sh" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/helmsh/helmsh-icon.svg" alt="helm" width="40" height="40"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-<a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> 
-<a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-<a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> 
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-<a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhuminathan46"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-bhuminathan46-0A66C2?style=flat"></a>
+  <a href="mailto:thisisbn46@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-thisisbn46%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bhumi46&show_icons=true&locale=en&layout=compact" alt="bhumi46" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bhumi46&show_icons=true&locale=en" alt="bhumi46" /></p>
+### About
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bhumi46&" alt="bhumi46" /></p>
+- DevOps Engineer at CyberPWN, placed at **MOSIP** (Modular Open Source Identity Platform) as Infrastructure Repository Maintainer: Kubernetes (RKE2), Helm/Helmsman, Istio, Argo CD, Kafka and storage across environments.
+- Reduced deployment time from **~1 week to ~2 hours**. Recognised with a CyberPWN Spot Award and a MOSIP Impact Award (2026) for Rapid Deployment.
+- **CKA** certified, December 2026 ([verify on Credly](https://www.credly.com/badges/a0126c00-27c4-48b6-83bd-deae0c73d09a)).
+- Exploring platform engineering (Backstage + Argo CD), MLOps, and agentic AI / LLM infrastructure.
+- 3.5+ years in DevOps, 6+ years overall. Mechanical engineer by degree.
+
+### Stack
+
+| Area | Tools |
+|---|---|
+| Kubernetes | RKE2, Helm, Helmsman, Istio, Longhorn |
+| GitOps & CI/CD | Argo CD, GitHub Actions, Jenkins |
+| Infrastructure as Code | Terraform |
+| Messaging | Kafka (Strimzi, KRaft) |
+| Cloud | AWS, Azure |
+| Observability | Grafana, Kibana |
+| Languages | Bash, Python, Go |
+
+<p>
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=kubernetes,docker,terraform,aws,azure,githubactions,linux,bash,python,go,grafana,git&perline=12">
+</p>
+
+### Featured work
+
+**MOSIP infrastructure**
+- [mosip/infra](https://github.com/mosip/infra): infrastructure provisioning for MOSIP deployments (Terraform)
+- [mosip/k8s-infra](https://github.com/mosip/k8s-infra): Kubernetes infrastructure to deploy MOSIP modules
+- [mosip/mosip-infra](https://github.com/mosip/mosip-infra): MOSIP deployment infrastructure
+
+**IDP lab**: an internal developer platform, built end to end
+- [platform-infra](https://github.com/bhumi46/platform-infra): Terraform for a kind cluster, environments and Argo CD bootstrap
+- [gitops](https://github.com/bhumi46/gitops): GitOps source for Argo CD (apps, envs, platform)
+- [backstage](https://github.com/bhumi46/backstage): Backstage app and software templates
+- [platform-workflows](https://github.com/bhumi46/platform-workflows): shared CI/CD with Conventional Commits → SemVer
+- Go services: [orders-svc](https://github.com/bhumi46/orders-svc), [users-svc](https://github.com/bhumi46/users-svc), [payment-svc](https://github.com/bhumi46/payment-svc)
+
+**Agentic AI**
+- [openfang-demo](https://github.com/bhumi46/openfang-demo): OpenFang autonomous coding agent experiment
