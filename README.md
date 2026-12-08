@@ -13,6 +13,10 @@
   <a href="mailto:thisisbn46@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-thisisbn46%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <img src="code.gif" width="600" alt="coding animation">
+</p>
+
 ---
 
 ### About
