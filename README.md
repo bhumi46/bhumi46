@@ -59,3 +59,30 @@
 
 **Agentic AI**
 - [openfang-demo](https://github.com/bhumi46/openfang-demo): OpenFang autonomous coding agent experiment
+
+### GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhumi46&theme=github_dark">
+    <img alt="Total contributions and contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhumi46&theme=github">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=bhumi46&hide_border=true&background=00000000&theme=dark">
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=bhumi46&hide_border=true&background=00000000&theme=default">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhumi46&theme=github_dark">
+    <img alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhumi46&theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhumi46&theme=github_dark">
+    <img alt="Top languages by commit" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhumi46&theme=github">
+  </picture>
+</p>
